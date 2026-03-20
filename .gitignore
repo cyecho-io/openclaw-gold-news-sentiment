@@ -1,0 +1,5 @@
+.DS_Store
+data/latest_*.json
+data/latest_*.md
+__pycache__/
+scripts/__pycache__/
